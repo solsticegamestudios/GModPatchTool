@@ -264,7 +264,7 @@
 			"bin/linux64/html_chromium_client.so": {
 				"executable": "true",
 				"fixed": "e55ae9f8a150e2304d1b3337077178349ef5822bd5dda472b7fc2a8a9cade847",
-				"original": "9ddaf6f4bb6bd7df8875402e8ccd8d9fbcba5f3e87d5fc8774dbc351c9c8f577",
+				"original": "b93b69670472f9a27474352f6c2c66967001a789dd5bab1bbb329c378d5fb18b",
 				"patch": "1ea20aa1057257696d30ee59aa6c6238fb8d72e495ce46c6efe90e47fa71f08a"
 			},
 			"bin/linux64/icudtl.dat": {
@@ -608,8 +608,8 @@
 			},
 			"garrysmod/html/css/menu/Menu.css": {
 				"fixed": "cfdfa0d204cdce2476d86698c2d250240de9b2674e06c5b82012b3fb3c56eacf",
-				"original": "1f896f70eb32bf3a253eeab8c05da6ec793c24191163fd72d9edbf4a809be62d",
-				"patch": "48fa3167e9b15d9eb17c7a80cb155e2b8a009a1fa6818af9ccf54e6135a2d664"
+				"original": "b72ceb13d8859a4968d5dfcf152ede85e22e5880dc4417ce373e0118fe90d5f8",
+				"patch": "1addd05a0a097fa31b9f5e37e96a9e91287d90ffd1b26169a46a21dfcdbacee6"
 			},
 			"garrysmod/html/css/menu/NewGame.css": {
 				"fixed": "fd3d0700a94075ca79b3631cba98fbbdc9cd44a6825370e2ab0a4a7c740e39e9",
@@ -633,8 +633,8 @@
 			},
 			"garrysmod/lua/menu/mainmenu.lua": {
 				"fixed": "62a9453f079673cf473081dddc857858591acfc20714cc149a4a324e92082f1d",
-				"original": "5aa96902bf076e0c3bdb06392f30987cf60b560ed9cee29676a0a5d53d50eacf",
-				"patch": "ae9d286a823842a5e996fbdb23483b2a3439ba4d1e10430daadb1fea0c431c43"
+				"original": "e6c21d2e0ff4adfa764c473fc9f85eece761006b986b59ac4ed1cb5cd859485f",
+				"patch": "31fffe75b35d273d85c797aea223d9694b7a9076d4dec75710ed9ca0dd2cf06b"
 			},
 			"garrysmod/resource/ClientScheme.res": {
 				"fixed": "3c86d3fe1792923e06240b1fd7ec60dcc34391c660faeeedc5bf3033bf40bd82",
@@ -1120,8 +1120,8 @@
 			},
 			"garrysmod/html/css/menu/Menu.css": {
 				"fixed": "cfdfa0d204cdce2476d86698c2d250240de9b2674e06c5b82012b3fb3c56eacf",
-				"original": "1f896f70eb32bf3a253eeab8c05da6ec793c24191163fd72d9edbf4a809be62d",
-				"patch": "48fa3167e9b15d9eb17c7a80cb155e2b8a009a1fa6818af9ccf54e6135a2d664"
+				"original": "b72ceb13d8859a4968d5dfcf152ede85e22e5880dc4417ce373e0118fe90d5f8",
+				"patch": "1addd05a0a097fa31b9f5e37e96a9e91287d90ffd1b26169a46a21dfcdbacee6"
 			},
 			"garrysmod/html/css/menu/NewGame.css": {
 				"fixed": "fd3d0700a94075ca79b3631cba98fbbdc9cd44a6825370e2ab0a4a7c740e39e9",
@@ -1145,8 +1145,8 @@
 			},
 			"garrysmod/lua/menu/mainmenu.lua": {
 				"fixed": "62a9453f079673cf473081dddc857858591acfc20714cc149a4a324e92082f1d",
-				"original": "5aa96902bf076e0c3bdb06392f30987cf60b560ed9cee29676a0a5d53d50eacf",
-				"patch": "ae9d286a823842a5e996fbdb23483b2a3439ba4d1e10430daadb1fea0c431c43"
+				"original": "e6c21d2e0ff4adfa764c473fc9f85eece761006b986b59ac4ed1cb5cd859485f",
+				"patch": "31fffe75b35d273d85c797aea223d9694b7a9076d4dec75710ed9ca0dd2cf06b"
 			},
 			"garrysmod/resource/ClientScheme.res": {
 				"fixed": "3c86d3fe1792923e06240b1fd7ec60dcc34391c660faeeedc5bf3033bf40bd82",
@@ -1435,8 +1435,8 @@
 			"bin/html_chromium.dll": {
 				"executable": "true",
 				"fixed": "787a54df76d46b73cf32a231aef42154612df7e5450df932002748f944c54252",
-				"original": "bce7846e2fbc966c08428e76def65b84c977cbfd139df7901efbc54ded0fa3e0",
-				"patch": "837d3666d1448933dc20981d2bff687e430e718015a9857dec59fb851f1d76da"
+				"original": "a9cb2a5eba50b54c5e84aae7c7d95c3108575b3991d1caea7b17eab40aa49028",
+				"patch": "c8fedf21c1ee91771fb1ac22ec83ba780f3a6d2476cfd61222909dba8ea8ae15"
 			},
 			"bin/icudtl.dat": {
 				"fixed": "7fc8f453677bb4624bb200e78080289e5ef5f4ca818e082980f98f60e8c83f32",
@@ -1804,8 +1804,8 @@
 			"bin/win64/html_chromium.dll": {
 				"executable": "true",
 				"fixed": "2c9706550d733f9045b2cb27067751c0230fd5d9532f081a9381fbb7853d70ea",
-				"original": "4a6da1e5938992469c65914c84e03c22f3193091bdb8e350b2e6ae4f76b65f84",
-				"patch": "e44e99a9bcca67b4cd1bd4235c53ac9919e4f3a1488259b98f56a8741c4f7df1"
+				"original": "8a2f594ece02b4b32648a70927cad561ad065c396a25096696694c1e6632e5c0",
+				"patch": "b9a595bd2acada2376ff4ec8df81e8fbc7e4c0e0b5aef46ebd260fc32b0c2576"
 			},
 			"bin/win64/icudtl.dat": {
 				"fixed": "7fc8f453677bb4624bb200e78080289e5ef5f4ca818e082980f98f60e8c83f32",
@@ -4523,14 +4523,14 @@
 			"bin/gmod.exe": {
 				"executable": "true",
 				"fixed": "85d065854b69728ea1e2340c7d4a54fb730315bd43c563f5d0b8ed44a5e096b9",
-				"original": "547cfe4fa020f88920caf2b7e7536da43c195359ac171b5c82c1ba6ba121ec26",
-				"patch": "8d5de58e4142517d21e8c37372fadffc93e78becafde4fba51eb6686e6c61bf2"
+				"original": "96025899dfb5539ccbf505458854192f9171606976270fa922f94a1212be8c2c",
+				"patch": "12867c05f6d135947c036be88956828566f0c329cd04c3541c415fe3bb63ab27"
 			},
 			"bin/html_chromium.dll": {
 				"executable": "true",
 				"fixed": "787a54df76d46b73cf32a231aef42154612df7e5450df932002748f944c54252",
-				"original": "501edc9728fc691a94b2624abf2bd5e3bda12f020068bbc70f54dc682772d8f3",
-				"patch": "a8f70945e79d9ba30666027e5b8a18a90d54ce749e8beed3354a10df476e0c3c"
+				"original": "e00769418ee063d201d266800ec2b4b5cdee3e35efb20e49150e78086be43903",
+				"patch": "f03414dc646c912df2849aca771caf9c28f979f181c71cf9497883623e1cc5ff"
 			},
 			"bin/icudtl.dat": {
 				"fixed": "7fc8f453677bb4624bb200e78080289e5ef5f4ca818e082980f98f60e8c83f32",
@@ -4898,14 +4898,14 @@
 			"bin/win64/gmod.exe": {
 				"executable": "true",
 				"fixed": "2cac06d261fef689ba4e14547ca30098d983ed1c56c3b5c2fae658dae7be2731",
-				"original": "5306b8554a4b39be95a8c9b506c3f99f5f5b43440431aecf8e5cad221e438cfe",
-				"patch": "a067f6a3e6bdfa7071a48f535b1e54e5a4443bb344cfa6045776b0edc4559011"
+				"original": "37710a04302cb7aaa13010fdc834fdd53b854dee6172e5e0993c2cf95bc89468",
+				"patch": "bac423458e488daf42ebb2082714d2c7a50fbb6a75d47ba17c3f129782384ee9"
 			},
 			"bin/win64/html_chromium.dll": {
 				"executable": "true",
 				"fixed": "2c9706550d733f9045b2cb27067751c0230fd5d9532f081a9381fbb7853d70ea",
-				"original": "778d07e319c2a9ed9d1aaf4c708148364d2abdeb3050da7830492fe956af3a14",
-				"patch": "9421125a0b9788841cc208c4a44f540f1f37d8aafdae837572f9039ec37d7b53"
+				"original": "96d1b40d11561cbbdcd71ad72faffe9f13cb06c670360b6a4cdea684fe586bbf",
+				"patch": "f38bf9d68de0eaa330604c4e8c8ba37b6af3bbe43697f8f3f056350878297507"
 			},
 			"bin/win64/icudtl.dat": {
 				"fixed": "7fc8f453677bb4624bb200e78080289e5ef5f4ca818e082980f98f60e8c83f32",
@@ -5248,8 +5248,8 @@
 			},
 			"garrysmod/html/css/menu/Menu.css": {
 				"fixed": "cfdfa0d204cdce2476d86698c2d250240de9b2674e06c5b82012b3fb3c56eacf",
-				"original": "1f896f70eb32bf3a253eeab8c05da6ec793c24191163fd72d9edbf4a809be62d",
-				"patch": "48fa3167e9b15d9eb17c7a80cb155e2b8a009a1fa6818af9ccf54e6135a2d664"
+				"original": "b72ceb13d8859a4968d5dfcf152ede85e22e5880dc4417ce373e0118fe90d5f8",
+				"patch": "1addd05a0a097fa31b9f5e37e96a9e91287d90ffd1b26169a46a21dfcdbacee6"
 			},
 			"garrysmod/html/css/menu/NewGame.css": {
 				"fixed": "fd3d0700a94075ca79b3631cba98fbbdc9cd44a6825370e2ab0a4a7c740e39e9",
@@ -5273,8 +5273,8 @@
 			},
 			"garrysmod/lua/menu/mainmenu.lua": {
 				"fixed": "62a9453f079673cf473081dddc857858591acfc20714cc149a4a324e92082f1d",
-				"original": "5aa96902bf076e0c3bdb06392f30987cf60b560ed9cee29676a0a5d53d50eacf",
-				"patch": "ae9d286a823842a5e996fbdb23483b2a3439ba4d1e10430daadb1fea0c431c43"
+				"original": "e6c21d2e0ff4adfa764c473fc9f85eece761006b986b59ac4ed1cb5cd859485f",
+				"patch": "31fffe75b35d273d85c797aea223d9694b7a9076d4dec75710ed9ca0dd2cf06b"
 			},
 			"garrysmod/resource/ClientScheme.res": {
 				"fixed": "3c86d3fe1792923e06240b1fd7ec60dcc34391c660faeeedc5bf3033bf40bd82",
