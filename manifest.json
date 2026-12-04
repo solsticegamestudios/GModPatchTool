@@ -1435,8 +1435,8 @@
 			"bin/html_chromium.dll": {
 				"executable": "true",
 				"fixed": "787a54df76d46b73cf32a231aef42154612df7e5450df932002748f944c54252",
-				"original": "a9cb2a5eba50b54c5e84aae7c7d95c3108575b3991d1caea7b17eab40aa49028",
-				"patch": "c8fedf21c1ee91771fb1ac22ec83ba780f3a6d2476cfd61222909dba8ea8ae15"
+				"original": "88070e584a95df4726d8b91a6b0f879a82b1a5ff6141840ce5cff5edb196c834",
+				"patch": "e90096339c95012763a7d2805e72ec0d3126c5762de55e4ff6d921eee2e3c0d4"
 			},
 			"bin/icudtl.dat": {
 				"fixed": "7fc8f453677bb4624bb200e78080289e5ef5f4ca818e082980f98f60e8c83f32",
@@ -1804,8 +1804,8 @@
 			"bin/win64/html_chromium.dll": {
 				"executable": "true",
 				"fixed": "2c9706550d733f9045b2cb27067751c0230fd5d9532f081a9381fbb7853d70ea",
-				"original": "8a2f594ece02b4b32648a70927cad561ad065c396a25096696694c1e6632e5c0",
-				"patch": "b9a595bd2acada2376ff4ec8df81e8fbc7e4c0e0b5aef46ebd260fc32b0c2576"
+				"original": "5c05caab5f41cf1502555f59f3d95ba45a906e397a7b8ba077065f95c24ab5ba",
+				"patch": "e957ca3dcb3dd7663b9236a0d355a6c2d5cf6f413f790ddc139799d26c5689d9"
 			},
 			"bin/win64/icudtl.dat": {
 				"fixed": "7fc8f453677bb4624bb200e78080289e5ef5f4ca818e082980f98f60e8c83f32",
@@ -2467,8 +2467,8 @@
 			"bin/html_chromium.dll": {
 				"executable": "true",
 				"fixed": "787a54df76d46b73cf32a231aef42154612df7e5450df932002748f944c54252",
-				"original": "b94f9276e24a27eb87d88771f9f4a131980ef5ac814c8dbc4f0c619c0a7443e0",
-				"patch": "698e386ac5546feb72e6c4b6854cf78bb90d4e7faee4a4db8575a22ba487797b"
+				"original": "f8b7b2db4f4d182727ad749c531fdebcf5358ac2feb5d3a0217b923baa550b3e",
+				"patch": "cdf618bc30257509bcf08b1717ad34105904b68d40cd459b4425e766aa899d12"
 			},
 			"bin/icudtl.dat": {
 				"fixed": "7fc8f453677bb4624bb200e78080289e5ef5f4ca818e082980f98f60e8c83f32",
@@ -2832,8 +2832,8 @@
 			"bin/win64/html_chromium.dll": {
 				"executable": "true",
 				"fixed": "2c9706550d733f9045b2cb27067751c0230fd5d9532f081a9381fbb7853d70ea",
-				"original": "c86429e8e6b5001c7c9fad4c79ff732dc8209ab1ebd597f2ef0a1088fdc8acc1",
-				"patch": "78da27de862890ad2fff5c6e157681c04b34495e8d0a7f0978a8a31075637a41"
+				"original": "7d93830adbec7d912d4c41de50dccade3af8663df68ad7361b7b0ee4d2e5f74b",
+				"patch": "9e4e83bdd03be5150af2432427a2fd093a2af165997949b2291d1ac3d7f99ae6"
 			},
 			"bin/win64/icudtl.dat": {
 				"fixed": "7fc8f453677bb4624bb200e78080289e5ef5f4ca818e082980f98f60e8c83f32",
@@ -3227,14 +3227,14 @@
 			"gmod.exe": {
 				"executable": "true",
 				"fixed": "85d065854b69728ea1e2340c7d4a54fb730315bd43c563f5d0b8ed44a5e096b9",
-				"original": "6f97af37d5643b0a41ee023883f8d291e9309eafdad4a84a9ed72d3c00524ed2",
-				"patch": "47f0af5c7fb1122789c3335c34f1186688decbe1de778f61769a179f244bb48f"
+				"original": "6421657daeb70c56e4e971544ef7a9bb238a44b980960a46c81664ece43d3793",
+				"patch": "badd24c716ba018942b1a2700a71b34f500b547951336e89e19410c109d39513"
 			},
 			"gmod_win64.exe": {
 				"executable": "true",
 				"fixed": "2cac06d261fef689ba4e14547ca30098d983ed1c56c3b5c2fae658dae7be2731",
-				"original": "66ce9ea7858080265d4ff6f5123da6f043ac5774f209a8cc97eb6169a799f757",
-				"patch": "f8809ac503f084577e9fc80e4e21db7d34e908324155c91edaf7b717178b0221"
+				"original": "18e8c639235c286afcc044e89443ed6443b0cac3f575ea82b0e799c6b1f25944",
+				"patch": "9e87b73a7d6c264b54bdea834fcf12d1e015c83d66c8db1b7176027296b8ff45"
 			}
 		},
 		"public": {
@@ -3495,8 +3495,8 @@
 			"bin/html_chromium.dll": {
 				"executable": "true",
 				"fixed": "787a54df76d46b73cf32a231aef42154612df7e5450df932002748f944c54252",
-				"original": "b94f9276e24a27eb87d88771f9f4a131980ef5ac814c8dbc4f0c619c0a7443e0",
-				"patch": "698e386ac5546feb72e6c4b6854cf78bb90d4e7faee4a4db8575a22ba487797b"
+				"original": "f8b7b2db4f4d182727ad749c531fdebcf5358ac2feb5d3a0217b923baa550b3e",
+				"patch": "cdf618bc30257509bcf08b1717ad34105904b68d40cd459b4425e766aa899d12"
 			},
 			"bin/icudtl.dat": {
 				"fixed": "7fc8f453677bb4624bb200e78080289e5ef5f4ca818e082980f98f60e8c83f32",
@@ -3860,8 +3860,8 @@
 			"bin/win64/html_chromium.dll": {
 				"executable": "true",
 				"fixed": "2c9706550d733f9045b2cb27067751c0230fd5d9532f081a9381fbb7853d70ea",
-				"original": "c86429e8e6b5001c7c9fad4c79ff732dc8209ab1ebd597f2ef0a1088fdc8acc1",
-				"patch": "78da27de862890ad2fff5c6e157681c04b34495e8d0a7f0978a8a31075637a41"
+				"original": "7d93830adbec7d912d4c41de50dccade3af8663df68ad7361b7b0ee4d2e5f74b",
+				"patch": "9e4e83bdd03be5150af2432427a2fd093a2af165997949b2291d1ac3d7f99ae6"
 			},
 			"bin/win64/icudtl.dat": {
 				"fixed": "7fc8f453677bb4624bb200e78080289e5ef5f4ca818e082980f98f60e8c83f32",
@@ -4255,14 +4255,14 @@
 			"gmod.exe": {
 				"executable": "true",
 				"fixed": "85d065854b69728ea1e2340c7d4a54fb730315bd43c563f5d0b8ed44a5e096b9",
-				"original": "6f97af37d5643b0a41ee023883f8d291e9309eafdad4a84a9ed72d3c00524ed2",
-				"patch": "47f0af5c7fb1122789c3335c34f1186688decbe1de778f61769a179f244bb48f"
+				"original": "6421657daeb70c56e4e971544ef7a9bb238a44b980960a46c81664ece43d3793",
+				"patch": "badd24c716ba018942b1a2700a71b34f500b547951336e89e19410c109d39513"
 			},
 			"gmod_win64.exe": {
 				"executable": "true",
 				"fixed": "2cac06d261fef689ba4e14547ca30098d983ed1c56c3b5c2fae658dae7be2731",
-				"original": "66ce9ea7858080265d4ff6f5123da6f043ac5774f209a8cc97eb6169a799f757",
-				"patch": "f8809ac503f084577e9fc80e4e21db7d34e908324155c91edaf7b717178b0221"
+				"original": "18e8c639235c286afcc044e89443ed6443b0cac3f575ea82b0e799c6b1f25944",
+				"patch": "9e87b73a7d6c264b54bdea834fcf12d1e015c83d66c8db1b7176027296b8ff45"
 			}
 		},
 		"x86-64": {
@@ -4529,8 +4529,8 @@
 			"bin/html_chromium.dll": {
 				"executable": "true",
 				"fixed": "787a54df76d46b73cf32a231aef42154612df7e5450df932002748f944c54252",
-				"original": "e00769418ee063d201d266800ec2b4b5cdee3e35efb20e49150e78086be43903",
-				"patch": "f03414dc646c912df2849aca771caf9c28f979f181c71cf9497883623e1cc5ff"
+				"original": "2e24b0a8f13bdcb9d8624feaa5e5b032a9bbad260d3cf4923de1f0db6078342c",
+				"patch": "f680676c194b55c883d3e7c20ef53402f4faaf181d36018a47ffebb551195945"
 			},
 			"bin/icudtl.dat": {
 				"fixed": "7fc8f453677bb4624bb200e78080289e5ef5f4ca818e082980f98f60e8c83f32",
@@ -4904,8 +4904,8 @@
 			"bin/win64/html_chromium.dll": {
 				"executable": "true",
 				"fixed": "2c9706550d733f9045b2cb27067751c0230fd5d9532f081a9381fbb7853d70ea",
-				"original": "96d1b40d11561cbbdcd71ad72faffe9f13cb06c670360b6a4cdea684fe586bbf",
-				"patch": "f38bf9d68de0eaa330604c4e8c8ba37b6af3bbe43697f8f3f056350878297507"
+				"original": "1022eb6d3a4ab5e9a28c204a234dc11a19eb5d324d6625812847eea5ae568a23",
+				"patch": "26a3b03c5585ed9dac33953f3f287c3fa8ab5438cedf4a21dc5ae3b7c50b75ac"
 			},
 			"bin/win64/icudtl.dat": {
 				"fixed": "7fc8f453677bb4624bb200e78080289e5ef5f4ca818e082980f98f60e8c83f32",
