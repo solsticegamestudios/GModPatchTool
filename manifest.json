@@ -1446,14 +1446,14 @@
 			"bin/libEGL.dll": {
 				"executable": "true",
 				"fixed": "7adb8d7c86b7f3ca7cf5596f6fd60963d27920759199473160845cfa14cfa6f0",
-				"original": "f6b50ad0cc890a7bf6dd0d403610f768e9a2856d85e06238e4872e12f419954a",
-				"patch": "f83f0742e66a0ccc22f8230347056420900d600f74569b2593460d092bbd4450"
+				"original": "null",
+				"patch": "5cae4bfdba24c5efd36e579839aafee18c394b10418089eb4ae45be54131d8b7"
 			},
 			"bin/libGLESv2.dll": {
 				"executable": "true",
 				"fixed": "2f5ac722b9b15194a316d9623c8928f633c10a4a6a9039466f0a116fc7295ce3",
-				"original": "ee1a293896a47d4b4f4e668974dc6b99b878d5c5ea6914bb2bf9a7970bc7273b",
-				"patch": "6628d28506c232d91453f3d330badafcf1c9baefa279a3a661a92aff60086f35"
+				"original": "null",
+				"patch": "ef8fecc978002e3f685f587b91d0d9bbe411fe40726667b43c277ab69f8c520a"
 			},
 			"bin/libcef.dll": {
 				"executable": "true",
